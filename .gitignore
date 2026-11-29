@@ -1,0 +1,21 @@
+@"
+# IDE & OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build & dependency folders
+target/
+build/
+dist/
+node_modules/
+.gradle/
+.mvn/
+
+# Environment & local secrets
+.env
+*.local
+"@ | Out-File -FilePath .gitignore -Encoding utf8
