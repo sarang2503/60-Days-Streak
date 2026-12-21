@@ -1,9 +1,11 @@
 package Day4;
 
 public class savingAccount extends bankAccount{
+    private float intrestRate;
+    
     public savingAccount(int accountNumber, String accountHolderName) {
         super(accountNumber, accountHolderName);
-        //TODO Auto-generated constructor stub
+        
     }
 
     public savingAccount(int accountNumber, String accountHolderName, double balance){
@@ -21,4 +23,18 @@ public class savingAccount extends bankAccount{
     }
     
     }
+    void setIntrestRate(float interestRate){
+        this.intrestRate=interestRate;
+    }
+float intrestRate(){
+    return intrestRate;
+}
+void getIntrestAmount(){
+    double interestAmount=getBalance()*intrestRate/100;
+    System.out.println("Interest Amount is : "+interestAmount);
+
+
+
+
+}
 }

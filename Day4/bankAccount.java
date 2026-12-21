@@ -44,8 +44,11 @@ public abstract class bankAccount {
     void getName(){
         System.out.println("Account Holder Name: " + accountHolderName);
     }
-    void getAccountNumber(){
-        System.out.println("Account Number: " + accountNumber);
+    String getAccountHolderName(){
+        return accountHolderName;
+    }
+    int getAccountNumber(){
+        return accountNumber;
     }
     double getBalance(){
         return balance;
